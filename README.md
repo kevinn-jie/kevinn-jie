@@ -8,7 +8,7 @@ Hello, I am Kevin Jie. I am student at **Temple High School** learning **C++** a
 
 * My Email: kevinwjie@gmail.com
 * My LinkedIn: [in/kevin-jie-21a477368](https://www.linkedin.com/in/kevin-jie-21a477368/)
-* My YouTube: [@kevinn-jie](https://www.youtube.com/@kevinn-jie)
+* My Instagram: [@kevinn_jie]([https://www.youtube.com/@kevinn-jie](https://www.instagram.com/kevinn_jie/))
 
 ## Tech Stack
 
