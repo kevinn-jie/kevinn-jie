@@ -13,5 +13,5 @@ Hello, I am Kevin Jie. I am student at **Temple High School** learning **C++** a
 
 ## Tech Stack
 
-* Python 3
 * C++20
+* Python3
