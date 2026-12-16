@@ -2,11 +2,7 @@
 
 ## About Me
 
-Hello, I am Kevin Jie.
-
-I am student at **Temple High School** learning **C++** and am interested in **computation and aerospace**.
-
-I like to use computers to **model and improve** physical systems, ensuring that they can be **fault-tolerant and dependable**.
+Hello, I am Kevin Jie. I am student at **Temple High School** learning **C++** and am interested in **computation and aerospace**. I like to use computers to **model and improve** physical systems, ensuring that they can be **fault-tolerant and dependable**.
 
 ## Social Links
 
